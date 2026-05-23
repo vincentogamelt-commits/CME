@@ -1,0 +1,72 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "tag:#strategy",
+      "color": {
+        "a": 1,
+        "rgb": 4178287
+      }
+    },
+    {
+      "query": "tag:#data",
+      "color": {
+        "a": 1,
+        "rgb": 5793266
+      }
+    },
+    {
+      "query": "tag:#validation",
+      "color": {
+        "a": 1,
+        "rgb": 13802566
+      }
+    },
+    {
+      "query": "tag:#killed",
+      "color": {
+        "a": 1,
+        "rgb": 16270665
+      }
+    },
+    {
+      "query": "tag:#research",
+      "color": {
+        "a": 1,
+        "rgb": 11035621
+      }
+    },
+    {
+      "query": "tag:#architecture",
+      "color": {
+        "a": 1,
+        "rgb": 16029253
+      }
+    },
+    {
+      "query": "tag:#moc",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1.4,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.3,
+  "repelStrength": 20,
+  "linkStrength": 1,
+  "linkDistance": 300,
+  "scale": 0.09218106995884746,
+  "close": false
+}
